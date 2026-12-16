@@ -1,0 +1,411 @@
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nonveg-page {
+    width: 100%;
+    min-height: 100vh;
+    background: #fffaf5;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* HEADER */
+
+.nonveg-header {
+    background: linear-gradient(135deg, #ff6500, #ff9800);
+    color: white;
+    padding: 30px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(255, 100, 0, 0.2);
+}
+
+.nonveg-tag {
+    display: inline-block;
+    background: white;
+    color: #ff6500;
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.nonveg-header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.nonveg-header p {
+    font-size: 15px;
+    color: #fff1e6;
+}
+
+.nonveg-count {
+    background: white;
+    color: #ff6500;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* BANNER */
+
+.nonveg-banner {
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    padding: 45px 8%;
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(35, 18, 5, 0.85),
+            rgba(80, 35, 0, 0.35)
+        ),
+        url("https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=1400")
+        center/cover no-repeat;
+}
+
+.nonveg-banner-content {
+    max-width: 550px;
+}
+
+.nonveg-banner h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.nonveg-banner p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.nonveg-banner a {
+    display: inline-block;
+    background: #ff7200;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nonveg-banner a:hover {
+    background: white;
+    color: #ff7200;
+}
+
+/* PRODUCT SECTION */
+
+.nonveg-section {
+    padding: 50px 6%;
+}
+
+.nonveg-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.nonveg-title span {
+    color: #ff7200;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.nonveg-title h2 {
+    color: #402414;
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.nonveg-title p {
+    color: #888;
+    font-size: 15px;
+}
+
+/* GRID */
+
+.nonveg-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* CARD */
+
+.nonveg-card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #ffe2cb;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: 0.3s ease;
+}
+
+.nonveg-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(255, 115, 0, 0.2);
+}
+
+/* IMAGE BOX */
+
+.nonveg-image-box {
+    height: 190px;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    background: #ffe8d5;
+}
+
+.nonveg-image-box img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.nonveg-card:hover .nonveg-image-box img {
+    transform: scale(1.1);
+}
+
+/* DISCOUNT */
+
+.nonveg-discount {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 2;
+    background: #ff6500;
+    color: white;
+    padding: 7px 11px;
+    font-size: 11px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* WISHLIST */
+
+.nonveg-wishlist {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    z-index: 2;
+    background: white;
+    color: #ff6500;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/* DETAILS */
+
+.nonveg-details {
+    padding: 18px;
+}
+
+.nonveg-details h3 {
+    font-size: 18px;
+    color: #382719;
+    margin-bottom: 8px;
+}
+
+.nonveg-quantity {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+/* RATING */
+
+.nonveg-rating {
+    color: #f5a000;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.nonveg-rating span {
+    color: #999;
+}
+
+/* PRICE */
+
+.nonveg-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eee;
+    padding-top: 14px;
+    gap: 8px;
+}
+
+.nonveg-price {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.nonveg-price strong {
+    font-size: 21px;
+    color: #ff6500;
+}
+
+.nonveg-price del {
+    font-size: 13px;
+    color: #999;
+}
+
+/* CART BUTTON */
+
+.nonveg-cart-btn {
+    background: linear-gradient(135deg, #ff6500, #ff9800);
+    color: white;
+    border: none;
+    padding: 10px 17px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nonveg-cart-btn:hover {
+    background: #e65300;
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+
+.nonveg-footer {
+    background: #382317;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.nonveg-footer h2 {
+    color: #ff9800;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.nonveg-footer p {
+    font-size: 13px;
+    color: #f4d8c3;
+    margin: 7px 0;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .nonveg-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .nonveg-header {
+        padding: 25px 5%;
+    }
+
+    .nonveg-header h1 {
+        font-size: 25px;
+    }
+
+    .nonveg-header p {
+        font-size: 12px;
+    }
+
+    .nonveg-count {
+        font-size: 12px;
+        padding: 9px 12px;
+    }
+
+    .nonveg-banner {
+        min-height: 250px;
+        padding: 30px 6%;
+    }
+
+    .nonveg-banner h2 {
+        font-size: 28px;
+    }
+
+    .nonveg-banner p {
+        font-size: 14px;
+    }
+
+    .nonveg-section {
+        padding: 35px 4%;
+    }
+
+    .nonveg-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .nonveg-image-box {
+        height: 145px;
+    }
+
+    .nonveg-details {
+        padding: 12px;
+    }
+
+    .nonveg-details h3 {
+        font-size: 14px;
+    }
+
+    .nonveg-price {
+        gap: 5px;
+    }
+
+    .nonveg-price strong {
+        font-size: 17px;
+    }
+
+    .nonveg-price del {
+        font-size: 11px;
+    }
+
+    .nonveg-cart-btn {
+        padding: 8px 10px;
+        font-size: 11px;
+    }
+
+    .nonveg-title h2 {
+        font-size: 24px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .nonveg-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nonveg-image-box {
+        height: 210px;
+    }
+
+}

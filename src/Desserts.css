@@ -1,0 +1,388 @@
+ 
+/* =====================================
+   DESSERTS PAGE
+===================================== */
+
+.desserts-page {
+  width: 100%;
+  min-height: 100vh;
+  background: #fffaf6;
+  font-family: Arial, Helvetica, sans-serif;
+  padding-bottom: 0;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.desserts-header {
+  width: 100%;
+  min-height: 165px;
+  background: linear-gradient(110deg, #ff7900, #ff9900);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+.desserts-header h1 {
+  color: #171717;
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.desserts-header p {
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* =====================================
+   DESSERT BANNER
+===================================== */
+
+.desserts-banner {
+  width: 100%;
+  min-height: 330px;
+  background:
+    linear-gradient(
+      rgba(35, 20, 10, 0.65),
+      rgba(35, 20, 10, 0.65)
+    ),
+    url("https://images.unsplash.com/photo-1488477181946-6428a0291777?w=1400")
+    center/cover no-repeat;
+
+  display: flex;
+  align-items: center;
+  padding: 45px 9%;
+}
+
+.desserts-banner > div {
+  max-width: 550px;
+}
+
+.dessert-banner-tag {
+  display: inline-block;
+  background: #ff9000;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.desserts-banner h2 {
+  color: white;
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.desserts-banner p {
+  color: white;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.dessert-explore-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: #ff9000;
+  color: white;
+  padding: 15px 27px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.dessert-explore-btn:hover {
+  background: #e66e00;
+  transform: translateY(-3px);
+}
+
+/* =====================================
+   DESSERT SECTION
+===================================== */
+
+.desserts-section {
+  width: 100%;
+  padding: 45px 0 55px;
+  background: #fffaf6;
+}
+
+/* Section Heading */
+
+.desserts-title {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.desserts-title > span {
+  display: block;
+  color: #e87813;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.desserts-title h2 {
+  color: #30251d;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.desserts-title p {
+  color: #888;
+  font-size: 14px;
+}
+
+/* =====================================
+   DESSERT GRID
+===================================== */
+
+.desserts-grid {
+  width: 100%;
+  padding: 0 5.4%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 23px;
+}
+
+/* =====================================
+   DESSERT CARD
+===================================== */
+
+.dessert-card {
+  background: white;
+  border: 1px solid #f3e4d5;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.dessert-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.10);
+}
+
+/* Dessert Image */
+
+.dessert-img-wrapper {
+  position: relative;
+  width: 100%;
+  height: 168px;
+  overflow: hidden;
+}
+
+.dessert-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.3s ease;
+}
+
+.dessert-card:hover .dessert-image {
+  transform: scale(1.04);
+}
+
+/* Dessert Badge */
+
+.dessert-badge {
+  display: none;
+}
+
+/* Dessert Information */
+
+.dessert-info {
+  padding: 17px 15px 15px;
+}
+
+/* Dessert Category */
+
+.dessert-category {
+  display: none;
+}
+
+/* Dessert Name */
+
+.dessert-info h3 {
+  color: #30251d;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 14px;
+}
+
+/* Price and Button */
+
+.dessert-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+/* Price */
+
+.dessert-bottom h4 {
+  color: #e87512;
+  font-size: 19px;
+  font-weight: 800;
+  margin: 0;
+}
+
+/* Add Button */
+
+.dessert-add-btn {
+  background: #ff9000;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 22px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.dessert-add-btn:hover {
+  background: #e66e00;
+  transform: scale(1.05);
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.desserts-footer {
+  width: 100%;
+  background: linear-gradient(110deg, #ff7900, #ff9900);
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+.desserts-footer h3 {
+  color: #171717;
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.desserts-footer p {
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+/* =====================================
+   TABLET RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+
+  .desserts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .dessert-img-wrapper {
+    height: 180px;
+  }
+
+  .desserts-banner {
+    min-height: 280px;
+    padding: 35px 6%;
+  }
+
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 600px) {
+
+  .desserts-header {
+    min-height: 140px;
+    padding: 25px 15px;
+  }
+
+  .desserts-header h1 {
+    font-size: 28px;
+  }
+
+  .desserts-header p {
+    font-size: 14px;
+  }
+
+  .desserts-banner {
+    min-height: 280px;
+    padding: 30px 20px;
+    background-position: center;
+  }
+
+  .desserts-banner h2 {
+    font-size: 27px;
+  }
+
+  .desserts-banner p {
+    font-size: 14px;
+  }
+
+  .dessert-explore-btn {
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+
+  .desserts-section {
+    padding: 35px 0;
+  }
+
+  .desserts-title {
+    margin-bottom: 28px;
+    padding: 0 10px;
+  }
+
+  .desserts-title h2 {
+    font-size: 23px;
+  }
+
+  .desserts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    padding: 0 15px;
+  }
+
+  .dessert-img-wrapper {
+    height: 135px;
+  }
+
+  .dessert-info {
+    padding: 12px 8px;
+  }
+
+  .dessert-info h3 {
+    font-size: 14px;
+  }
+
+  .dessert-bottom h4 {
+    font-size: 16px;
+  }
+
+  .dessert-add-btn {
+    padding: 9px 13px;
+    font-size: 11px;
+  }
+
+}
